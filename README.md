@@ -26,6 +26,7 @@ Selecciona una sesión para consultar su objetivo, actividades, aprendizajes, ev
 | [📘 S10 · Selección de la solución](bitacora/S10.md) | Estaciones ecológicas para separar y registrar residuos |
 | [📘 S11 · Desafío del Marshmallow](bitacora/S11.md) | Prototipado rápido, construcción y trabajo en equipo |
 | [📘 S12 · Prototipo funcional](bitacora/S12.md) | Aplicación web, registro QR, panel del operador y pruebas |
+| [📘 S13 · Feria Capstone](bitacora/S13.md) | Presentación y cierre de EcoFab Lab |
 | [♻️ Avances de la propuesta](bitacora/AVANCES_PROPUESTA.md) | Aplicación web, panel del operador y contenedores inteligentes |
 
 ---
